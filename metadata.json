@@ -1,0 +1,6 @@
+{
+  "name": "Chinese Quiz Battle",
+  "description": "ศึกประลองเซียนภาษาจีน · เกมตอบคำถามภาษาจีนแบบเรียลไทม์สำหรับ 5 กลุ่ม พร้อมหน้าจอครูและผู้เล่นบนมือถือ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
